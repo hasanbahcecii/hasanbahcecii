@@ -23,24 +23,26 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🔧 ArduCore `WIP`
-**AVR · Register-level C · FSM · Binary Protocol**
+### 🧱 Surface Anomaly Detector
+**YOLOv8 · ONNX · TensorRT · Edge Inference**
 
-Sub-system controller on ATmega328P — no `delay()`, no `analogWrite()`, no Servo lib. PCINT-driven echo capture, ISR-based sensor averaging, binary host-command framing, 5-state FSM.
+Concrete crack detection for infrastructure inspection. A 1.4M-parameter YOLOv8-nano classifier trained on SDNET2018 (56K patches) runs as a sliding window over full photos and outputs a crack heatmap with flagged regions. Evaluated on a per-photo split with bootstrap confidence intervals; installable CLI, CI-tested.
 
-Roadmap → custom USART driver · Timer1 Fast PWM · WDT · **STM32 port**
+`Cracked F1 0.835 (95% CI 0.80–0.87) · 0.77 ms/patch TensorRT FP16`
 
-[![GitHub](https://img.shields.io/badge/GitHub-arducore-black?style=flat-square&logo=github)](https://github.com/hasanbahcecii/arducore)
+[![GitHub](https://img.shields.io/badge/GitHub-surface--anomaly--detector-black?style=flat-square&logo=github)](https://github.com/hasanbahcecii/surface-anomaly-detector)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎯 UAV Target Selection `private · TEKNOFEST`
-**PyTorch · Transformer · GNN · TCN**
+### 🔧 ArduCore
+**AVR · Register-level C/C++ · FSM · Binary UART Protocol**
 
-4-architecture benchmark on 1.18M labeled multi-UAV scenarios. Full Transformer: **91.5% val acc** vs 82.2% TCN baseline. Dual-attention: temporal + spatial. Selected for ground station deployment.
+Sub-system controller on ATmega328P with no Arduino Servo or `analogRead()`. Register-level USART, Timer1 PWM and interrupt-driven ADC drivers; PCINT echo capture; 5-state FSM with latched fault recovery and watchdog. Native unit tests and simavr end-to-end tests run in CI.
 
-`137K params · <1ms GPU inference`
+`v0.8 · STM32 port on the roadmap`
+
+[![GitHub](https://img.shields.io/badge/GitHub-ArduCore-black?style=flat-square&logo=github)](https://github.com/hasanbahcecii/ArduCore)
 
 </td>
 </tr>
@@ -50,20 +52,21 @@ Roadmap → custom USART driver · Timer1 Fast PWM · WDT · **STM32 port**
 ### 🌫️ Air Quality Forecasting
 **PyTorch · FastAPI · Streamlit · Time-Series**
 
-Hourly NO₂ from 72-step multivariate stream. Full pipeline: imputation → normalization → LSTM → API → UI.
+Hourly NO₂ forecasting from a 72-hour, 7-feature sensor window (UCI Air Quality, 9.3K samples). End-to-end pipeline: interpolation → normalization → 2-layer LSTM → FastAPI service on Render → Streamlit UI.
 
-`MAE 46.65 μg/m³ · ~35% vs persistence`
+`MAE 46.65 μg/m³ · RMSE 59.73 μg/m³`
 
 [![Demo](https://img.shields.io/badge/Demo-Streamlit-FF4B4B?style=flat-square)](https://air-quality-prediction-ehb9tnezgfquw42hvveumr.streamlit.app)
+[![API](https://img.shields.io/badge/API-Swagger-009688?style=flat-square&logo=fastapi&logoColor=white)](https://air-quality-api-wuxw.onrender.com/docs)
 [![GitHub](https://img.shields.io/badge/GitHub-air--quality--prediction-black?style=flat-square&logo=github)](https://github.com/hasanbahcecii/air-quality-prediction)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎙️ LLM Voice Assistant
-**STT → LLM → TTS · Wake Word · 14 modules**
+**STT → LLM → TTS · Gradio · Local Gemma 3 4B**
 
-Dual-backend LLM (OpenAI + HuggingFace), real-time STT, neural TTS, wake-word detection. Hot-swap provider with no code change.
+English/Turkish voice assistant with a browser UI and a CLI that share one response service. Streams replies from a quantized Gemma 3 4B (GGUF) running on 2 CPU cores, with no paid API. Wake-word mode in the CLI, Edge TTS voice output, per-session history.
 
 [![Demo](https://img.shields.io/badge/Demo-HuggingFace-yellow?style=flat-square)](https://hasanbahceci-voice-assistant.hf.space)
 [![GitHub](https://img.shields.io/badge/GitHub-voice__assistant-black?style=flat-square&logo=github)](https://github.com/hasanbahcecii/voice_assistant)
@@ -92,15 +95,17 @@ Dual-backend LLM (OpenAI + HuggingFace), real-time STT, neural TTS, wake-word de
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-`CNN · LSTM · GRU · TCN · GNN · Transformer · UKF · Transfer Learning · Time-Series · Computer Vision`
+`CNN · LSTM · GRU · TCN · GNN · Transformer · YOLOv8 · UKF · Transfer Learning · Time-Series · Computer Vision`
 
 **Deployment & Tools**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-`REST APIs · OpenAI API · Hugging Face · ONNX Runtime`
+`REST APIs · ONNX Runtime · TensorRT · Hugging Face Spaces · pytest · Google Colab`
 
 **Mobile**
 
