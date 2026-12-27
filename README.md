@@ -1,6 +1,6 @@
-### Hi, I'm Hasan 👋
+<img src="assets/banner.svg" alt="Hasan Bahçeci — Robotics, embedded systems and edge AI." width="100%"/>
 
-I'm a computer engineering student who builds the parts of autonomous systems that sit between a sensor and a motor: perception models, the code that runs them on edge hardware, and the firmware underneath. I care about numbers I can defend, so my projects come with baselines, honest error analysis and the limits written down.
+I'm a computer engineering student working on robotics and embedded AI: perception models, getting them to run on small hardware, and the firmware underneath. I care about numbers I can defend, so my projects come with baselines, honest error analysis and the limits written down.
 
 Right now I'm working on crack detection for infrastructure inspection, register-level AVR firmware, and target selection for a TEKNOFEST combat UAV.
 
